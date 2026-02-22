@@ -1,0 +1,3 @@
+[console_scripts]
+claim-document = claim_audio_pipeline.cli_document:main
+claim-pipeline = claim_audio_pipeline.cli:main

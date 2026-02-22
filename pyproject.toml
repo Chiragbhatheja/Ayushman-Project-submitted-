@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claim-audio-pipeline"
+version = "0.1.0"
+description = "Local backend pipeline for insurance claim audio to structured JSON"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "openai-whisper>=20250625",
+  "pydantic>=2.8.0",
+  "python-dateutil>=2.9.0",
+  "librosa>=0.10.2",
+  "soundfile>=0.12.1",
+  "sounddevice>=0.4.7",
+  "numpy>=1.26.0",
+  "noisereduce>=3.0.0",
+  "easyocr>=1.7.0",
+  "pymupdf>=1.24.0",
+  "pillow>=11.0.0"
+]
+
+[project.scripts]
+claim-pipeline = "claim_audio_pipeline.cli:main"
+claim-document = "claim_audio_pipeline.cli_document:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

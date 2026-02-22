@@ -1,0 +1,264 @@
+2026-02-21 17:20:00 | INFO | claim_audio_pipeline | Loading Whisper model: base
+2026-02-21 17:20:07 | INFO | claim_audio_pipeline | Whisper model loaded: base
+2026-02-21 17:20:07 | INFO | claim_audio_pipeline | Pipeline start (microphone): duration_seconds=10
+2026-02-21 17:20:07 | INFO | claim_audio_pipeline | Audio intake: recording microphone duration=10s sample_rate=16000
+2026-02-21 17:20:23 | INFO | claim_audio_pipeline | Microphone recording saved: .work/mic_a8fe11f014dd41548b93768cbfedca75.wav
+2026-02-21 17:20:23 | DEBUG | claim_audio_pipeline | Normalizing audio to 16k mono WAV input=.work/mic_a8fe11f014dd41548b93768cbfedca75.wav
+2026-02-21 17:20:43 | INFO | claim_audio_pipeline | Microphone audio normalized: .work/normalized_31bddf441fdf4cb4954c58509da84401.wav
+2026-02-21 17:20:43 | INFO | claim_audio_pipeline | Transcription start: .work/normalized_31bddf441fdf4cb4954c58509da84401.wav
+2026-02-21 17:21:14 | INFO | claim_audio_pipeline | Loading Whisper model: base
+2026-02-21 17:21:15 | INFO | claim_audio_pipeline | Whisper model loaded: base
+2026-02-21 17:21:15 | INFO | claim_audio_pipeline | Pipeline start (microphone): duration_seconds=8
+2026-02-21 17:21:15 | INFO | claim_audio_pipeline | Audio intake: recording microphone duration=8s sample_rate=16000
+2026-02-21 17:21:23 | INFO | claim_audio_pipeline | Microphone recording saved: .work/mic_64165732fb9f47779a78358159ab2574.wav
+2026-02-21 17:21:23 | DEBUG | claim_audio_pipeline | Normalizing audio to 16k mono WAV input=.work/mic_64165732fb9f47779a78358159ab2574.wav
+2026-02-21 17:21:24 | INFO | claim_audio_pipeline | Microphone audio normalized: .work/normalized_cea19ab8507a4e47b8a89bb840bb1314.wav
+2026-02-21 17:21:24 | INFO | claim_audio_pipeline | Transcription start: .work/normalized_cea19ab8507a4e47b8a89bb840bb1314.wav
+2026-02-21 17:21:25 | INFO | claim_audio_pipeline | Transcription complete chars=46 stt_confidence=0.726
+2026-02-21 17:21:25 | DEBUG | claim_audio_pipeline | Cleaning transcript text
+2026-02-21 17:21:25 | INFO | claim_audio_pipeline | Extracting structured claim fields
+2026-02-21 17:21:25 | INFO | claim_audio_pipeline | Validation complete is_valid=False missing=['incident_date', 'claimed_amount'] overall_confidence=0.538
+2026-02-21 17:21:25 | INFO | claim_audio_pipeline | Result JSON written: output/0dafadc289754bb584468e05ace2098b.json
+2026-02-21 17:21:25 | INFO | claim_audio_pipeline | Pipeline complete request_id=0dafadc289754bb584468e05ace2098b
+2026-02-21 17:25:19 | DEBUG | claim_audio_pipeline | Cleaning transcript text
+2026-02-21 17:25:19 | INFO | claim_audio_pipeline | Extracting structured claim fields
+2026-02-21 17:25:19 | DEBUG | claim_audio_pipeline | Cleaning transcript text
+2026-02-21 17:26:02 | DEBUG | claim_audio_pipeline | Cleaning transcript text
+2026-02-21 17:26:02 | INFO | claim_audio_pipeline | Extracting structured claim fields
+2026-02-21 17:26:02 | DEBUG | claim_audio_pipeline | Cleaning transcript text
+2026-02-21 17:27:12 | INFO | claim_audio_pipeline | Loading Whisper model: base
+2026-02-21 17:27:13 | INFO | claim_audio_pipeline | Whisper model loaded: base
+2026-02-21 17:27:13 | INFO | claim_audio_pipeline | Pipeline start (microphone): duration_seconds=10
+2026-02-21 17:27:13 | INFO | claim_audio_pipeline | Audio intake: recording microphone duration=10s sample_rate=16000
+2026-02-21 17:27:23 | INFO | claim_audio_pipeline | Microphone recording saved: .work/mic_5c7806926e9a42a3b52670c2c7cb0419.wav
+2026-02-21 17:27:23 | DEBUG | claim_audio_pipeline | Normalizing audio to 16k mono WAV input=.work/mic_5c7806926e9a42a3b52670c2c7cb0419.wav
+2026-02-21 17:27:34 | INFO | claim_audio_pipeline | Microphone audio normalized: .work/normalized_0e5f0c652f504cfc8d89b5d39a46af7d.wav
+2026-02-21 17:27:34 | INFO | claim_audio_pipeline | Transcription start: .work/normalized_0e5f0c652f504cfc8d89b5d39a46af7d.wav
+2026-02-21 17:27:35 | INFO | claim_audio_pipeline | Transcription complete chars=85 stt_confidence=0.921
+2026-02-21 17:27:35 | DEBUG | claim_audio_pipeline | Cleaning transcript text
+2026-02-21 17:27:35 | DEBUG | claim_audio_pipeline | Cleaning transcript text
+2026-02-21 17:27:35 | INFO | claim_audio_pipeline | Extracting structured claim fields
+2026-02-21 17:27:35 | INFO | claim_audio_pipeline | Validation complete is_valid=True missing=[] overall_confidence=0.917
+2026-02-21 17:27:35 | INFO | claim_audio_pipeline | Result JSON written: output/ffb2be7347db40e6b258e06912f9f87a.json
+2026-02-21 17:27:35 | INFO | claim_audio_pipeline | Pipeline complete request_id=ffb2be7347db40e6b258e06912f9f87a
+2026-02-21 18:56:34 | INFO | claim_audio_pipeline | Loading Whisper model: base
+2026-02-21 18:56:35 | INFO | claim_audio_pipeline | Whisper model loaded: base
+2026-02-21 18:56:35 | INFO | claim_audio_pipeline | Pipeline start (microphone): duration_seconds=12
+2026-02-21 18:56:35 | INFO | claim_audio_pipeline | Audio intake: recording microphone duration=12s sample_rate=16000
+2026-02-21 18:56:47 | INFO | claim_audio_pipeline | Microphone recording saved: .work/mic_13172e55f2664bebb49bbaa191ef8010.wav
+2026-02-21 18:56:47 | DEBUG | claim_audio_pipeline | Normalizing audio to 16k mono WAV input=.work/mic_13172e55f2664bebb49bbaa191ef8010.wav
+2026-02-21 18:56:48 | DEBUG | claim_audio_pipeline | Applying noise reduction
+2026-02-21 18:56:48 | INFO | claim_audio_pipeline | Microphone audio normalized: .work/normalized_2ffe6ed5c41c4bfba7310c0e1d1cb08d.wav
+2026-02-21 18:56:48 | INFO | claim_audio_pipeline | Transcription start: .work/normalized_2ffe6ed5c41c4bfba7310c0e1d1cb08d.wav
+2026-02-21 18:56:49 | INFO | claim_audio_pipeline | Transcription complete chars=74 stt_confidence=0.791
+2026-02-21 18:56:49 | DEBUG | claim_audio_pipeline | Cleaning transcript text
+2026-02-21 18:56:49 | DEBUG | claim_audio_pipeline | Cleaning transcript text
+2026-02-21 18:56:49 | INFO | claim_audio_pipeline | Extracting structured claim fields
+2026-02-21 18:56:49 | INFO | claim_audio_pipeline | Validation complete is_valid=True missing=[] overall_confidence=0.852
+2026-02-21 18:56:49 | INFO | claim_audio_pipeline | Result JSON written: output/ca5039ba289946b3bd5a93c71ef70f47.json
+2026-02-21 18:56:49 | INFO | claim_audio_pipeline | Pipeline complete request_id=ca5039ba289946b3bd5a93c71ef70f47
+2026-02-22 17:17:57 | INFO | claim_audio_pipeline | Loading PaddleOCR model: language=en use_cuda=False
+2026-02-22 17:18:34 | INFO | claim_audio_pipeline | Loading PaddleOCR model: language=en use_cuda=False
+2026-02-22 17:19:02 | INFO | claim_audio_pipeline | Loading PaddleOCR model: language=en use_cuda=False
+2026-02-22 17:20:11 | INFO | claim_audio_pipeline | Loading EasyOCR model: language=en use_cuda=False
+2026-02-22 17:20:20 | INFO | claim_audio_pipeline | EasyOCR model loaded
+2026-02-22 17:20:20 | INFO | claim_audio_pipeline | Document pipeline start: ./test_invoice.png
+2026-02-22 17:20:20 | INFO | claim_audio_pipeline | Document intake: file=test_invoice.png filetype=.png
+2026-02-22 17:20:20 | INFO | claim_audio_pipeline | File is already an image, validating...
+2026-02-22 17:20:20 | DEBUG | claim_audio_pipeline | Image validated: size=800x600 mode=RGB
+2026-02-22 17:20:20 | INFO | claim_audio_pipeline | OCR extraction start: test_invoice.png
+2026-02-22 17:20:22 | INFO | claim_audio_pipeline | OCR extraction complete: lines=19 avg_confidence=0.798
+2026-02-22 17:20:22 | DEBUG | claim_audio_pipeline | Cleaning OCR text
+2026-02-22 17:20:22 | INFO | claim_audio_pipeline | Extracting structured invoice fields
+2026-02-22 17:20:22 | INFO | claim_audio_pipeline | Document validation complete is_valid=True missing=[] overall_confidence=0.744
+2026-02-22 17:20:22 | INFO | claim_audio_pipeline | Document result JSON written: output/doc_8af30e4276e14d099b953ee50cf7f8c9.json
+2026-02-22 17:20:22 | INFO | claim_audio_pipeline | Document pipeline complete request_id=8af30e4276e14d099b953ee50cf7f8c9
+2026-02-22 17:28:49 | INFO | claim_audio_pipeline | Loading EasyOCR model: language=en use_cuda=False
+2026-02-22 17:28:51 | INFO | claim_audio_pipeline | EasyOCR model loaded
+2026-02-22 17:28:51 | INFO | claim_audio_pipeline | Document pipeline start: ./real_invoice_test.png
+2026-02-22 17:28:51 | INFO | claim_audio_pipeline | Document intake: file=real_invoice_test.png filetype=.png
+2026-02-22 17:28:51 | INFO | claim_audio_pipeline | File is already an image, validating...
+2026-02-22 17:28:51 | DEBUG | claim_audio_pipeline | Image validated: size=900x800 mode=RGB
+2026-02-22 17:28:51 | INFO | claim_audio_pipeline | OCR extraction start: real_invoice_test.png
+2026-02-22 17:28:55 | INFO | claim_audio_pipeline | OCR extraction complete: lines=20 avg_confidence=0.654
+2026-02-22 17:28:55 | DEBUG | claim_audio_pipeline | Cleaning OCR text
+2026-02-22 17:28:55 | INFO | claim_audio_pipeline | Extracting structured invoice fields
+2026-02-22 17:28:55 | INFO | claim_audio_pipeline | Document validation complete is_valid=False missing=['invoice_date'] overall_confidence=0.596
+2026-02-22 17:28:55 | INFO | claim_audio_pipeline | Document result JSON written: output/doc_20cd5c6144354cc68cf59991c562341a.json
+2026-02-22 17:28:55 | INFO | claim_audio_pipeline | Document pipeline complete request_id=20cd5c6144354cc68cf59991c562341a
+2026-02-22 17:29:27 | INFO | claim_audio_pipeline | Loading EasyOCR model: language=en use_cuda=False
+2026-02-22 17:29:29 | INFO | claim_audio_pipeline | EasyOCR model loaded
+2026-02-22 17:29:29 | INFO | claim_audio_pipeline | Document pipeline start: ./real_invoice_test.png
+2026-02-22 17:29:29 | INFO | claim_audio_pipeline | Document intake: file=real_invoice_test.png filetype=.png
+2026-02-22 17:29:29 | INFO | claim_audio_pipeline | File is already an image, validating...
+2026-02-22 17:29:29 | DEBUG | claim_audio_pipeline | Image validated: size=900x800 mode=RGB
+2026-02-22 17:29:29 | INFO | claim_audio_pipeline | OCR extraction start: real_invoice_test.png
+2026-02-22 17:29:34 | INFO | claim_audio_pipeline | OCR extraction complete: lines=20 avg_confidence=0.654
+2026-02-22 17:29:34 | DEBUG | claim_audio_pipeline | Cleaning OCR text
+2026-02-22 17:29:34 | INFO | claim_audio_pipeline | Extracting structured invoice fields
+2026-02-22 17:33:38 | INFO | claim_audio_pipeline | Loading EasyOCR model: language=en use_cuda=False
+2026-02-22 17:33:41 | INFO | claim_audio_pipeline | EasyOCR model loaded
+2026-02-22 17:33:41 | INFO | claim_audio_pipeline | Document pipeline start: ./real_invoice_test.png
+2026-02-22 17:33:41 | INFO | claim_audio_pipeline | Document intake: file=real_invoice_test.png filetype=.png
+2026-02-22 17:33:41 | INFO | claim_audio_pipeline | File is already an image, validating...
+2026-02-22 17:33:41 | DEBUG | claim_audio_pipeline | Image validated: size=900x800 mode=RGB
+2026-02-22 17:33:41 | INFO | claim_audio_pipeline | OCR extraction start: real_invoice_test.png
+2026-02-22 17:33:44 | INFO | claim_audio_pipeline | OCR extraction complete: lines=20 avg_confidence=0.654
+2026-02-22 17:33:44 | DEBUG | claim_audio_pipeline | Cleaning OCR text
+2026-02-22 17:33:44 | INFO | claim_audio_pipeline | Extracting structured invoice fields
+2026-02-22 17:33:44 | INFO | claim_audio_pipeline | Document validation complete is_valid=False missing=['total_amount'] overall_confidence=0.596
+2026-02-22 17:33:44 | INFO | claim_audio_pipeline | Document result JSON written: output/doc_2ccc8ad3b2bb4503a7c4f69481ccbdb4.json
+2026-02-22 17:33:44 | INFO | claim_audio_pipeline | Document pipeline complete request_id=2ccc8ad3b2bb4503a7c4f69481ccbdb4
+2026-02-22 17:44:31 | INFO | claim_audio_pipeline | Loading EasyOCR model: language=en use_cuda=False
+2026-02-22 17:44:34 | INFO | claim_audio_pipeline | EasyOCR model loaded
+2026-02-22 17:44:34 | INFO | claim_audio_pipeline | Document pipeline start: ./real_invoice_test.png
+2026-02-22 17:44:34 | INFO | claim_audio_pipeline | Document intake: file=real_invoice_test.png filetype=.png
+2026-02-22 17:44:34 | INFO | claim_audio_pipeline | File is already an image, validating...
+2026-02-22 17:44:34 | DEBUG | claim_audio_pipeline | Image validated: size=900x800 mode=RGB
+2026-02-22 17:44:34 | INFO | claim_audio_pipeline | OCR extraction start: real_invoice_test.png
+2026-02-22 17:44:38 | INFO | claim_audio_pipeline | OCR extraction complete: lines=20 avg_confidence=0.654
+2026-02-22 17:44:38 | DEBUG | claim_audio_pipeline | Cleaning OCR text
+2026-02-22 17:44:38 | INFO | claim_audio_pipeline | Extracting structured invoice fields
+2026-02-22 17:44:38 | INFO | claim_audio_pipeline | Document validation complete is_valid=False missing=['total_amount'] overall_confidence=0.551
+2026-02-22 17:44:38 | INFO | claim_audio_pipeline | Document result JSON written: output/doc_ddf2adcd87634ff08cbbfad3c1ca1717.json
+2026-02-22 17:44:38 | INFO | claim_audio_pipeline | Document pipeline complete request_id=ddf2adcd87634ff08cbbfad3c1ca1717
+2026-02-22 17:45:33 | INFO | claim_audio_pipeline | Loading EasyOCR model: language=en use_cuda=False
+2026-02-22 17:45:35 | INFO | claim_audio_pipeline | EasyOCR model loaded
+2026-02-22 17:45:35 | INFO | claim_audio_pipeline | Document pipeline start: ./real_invoice_test.png
+2026-02-22 17:45:35 | INFO | claim_audio_pipeline | Document intake: file=real_invoice_test.png filetype=.png
+2026-02-22 17:45:35 | INFO | claim_audio_pipeline | File is already an image, validating...
+2026-02-22 17:45:35 | DEBUG | claim_audio_pipeline | Image validated: size=900x800 mode=RGB
+2026-02-22 17:45:35 | INFO | claim_audio_pipeline | OCR extraction start: real_invoice_test.png
+2026-02-22 17:45:39 | INFO | claim_audio_pipeline | OCR extraction complete: lines=20 avg_confidence=0.654
+2026-02-22 17:45:39 | DEBUG | claim_audio_pipeline | Cleaning OCR text
+2026-02-22 17:45:39 | INFO | claim_audio_pipeline | Extracting structured invoice fields
+2026-02-22 17:49:34 | INFO | claim_audio_pipeline | Loading EasyOCR model: language=en use_cuda=False
+2026-02-22 17:49:36 | INFO | claim_audio_pipeline | EasyOCR model loaded
+2026-02-22 17:49:36 | INFO | claim_audio_pipeline | Document pipeline start: ./real_invoice_test.png
+2026-02-22 17:49:36 | INFO | claim_audio_pipeline | Document intake: file=real_invoice_test.png filetype=.png
+2026-02-22 17:49:36 | INFO | claim_audio_pipeline | File is already an image, validating...
+2026-02-22 17:49:36 | DEBUG | claim_audio_pipeline | Image validated: size=900x800 mode=RGB
+2026-02-22 17:49:36 | INFO | claim_audio_pipeline | OCR extraction start: real_invoice_test.png
+2026-02-22 17:49:40 | INFO | claim_audio_pipeline | OCR extraction complete: lines=20 avg_confidence=0.654
+2026-02-22 17:49:40 | DEBUG | claim_audio_pipeline | Cleaning OCR text
+2026-02-22 17:49:40 | INFO | claim_audio_pipeline | Extracting structured invoice fields
+2026-02-22 17:49:40 | INFO | claim_audio_pipeline | Document validation complete is_valid=True missing=[] overall_confidence=0.653
+2026-02-22 17:49:40 | INFO | claim_audio_pipeline | Document result JSON written: output/doc_da8f49f525cc47fcadd0714dfede95a2.json
+2026-02-22 17:49:40 | INFO | claim_audio_pipeline | Document pipeline complete request_id=da8f49f525cc47fcadd0714dfede95a2
+2026-02-22 17:50:36 | INFO | claim_audio_pipeline | Loading EasyOCR model: language=en use_cuda=False
+2026-02-22 17:50:39 | INFO | claim_audio_pipeline | EasyOCR model loaded
+2026-02-22 17:50:39 | INFO | claim_audio_pipeline | Document pipeline start: ./real_invoice_test.png
+2026-02-22 17:50:39 | INFO | claim_audio_pipeline | Document intake: file=real_invoice_test.png filetype=.png
+2026-02-22 17:50:39 | INFO | claim_audio_pipeline | File is already an image, validating...
+2026-02-22 17:50:39 | DEBUG | claim_audio_pipeline | Image validated: size=900x800 mode=RGB
+2026-02-22 17:50:39 | INFO | claim_audio_pipeline | OCR extraction start: real_invoice_test.png
+2026-02-22 17:50:43 | INFO | claim_audio_pipeline | OCR extraction complete: lines=20 avg_confidence=0.654
+2026-02-22 17:50:43 | DEBUG | claim_audio_pipeline | Cleaning OCR text
+2026-02-22 17:50:43 | INFO | claim_audio_pipeline | Extracting structured invoice fields
+2026-02-22 17:50:43 | INFO | claim_audio_pipeline | Document validation complete is_valid=True missing=[] overall_confidence=0.713
+2026-02-22 17:50:43 | INFO | claim_audio_pipeline | Document result JSON written: output/doc_1d20a5a02c8041d98e6f88795c309530.json
+2026-02-22 17:50:43 | INFO | claim_audio_pipeline | Document pipeline complete request_id=1d20a5a02c8041d98e6f88795c309530
+2026-02-22 17:51:17 | INFO | claim_audio_pipeline | Loading EasyOCR model: language=en use_cuda=False
+2026-02-22 17:51:19 | INFO | claim_audio_pipeline | EasyOCR model loaded
+2026-02-22 17:51:19 | INFO | claim_audio_pipeline | Document pipeline start: ./real_invoice_test.png
+2026-02-22 17:51:19 | INFO | claim_audio_pipeline | Document intake: file=real_invoice_test.png filetype=.png
+2026-02-22 17:51:19 | INFO | claim_audio_pipeline | File is already an image, validating...
+2026-02-22 17:51:19 | DEBUG | claim_audio_pipeline | Image validated: size=900x800 mode=RGB
+2026-02-22 17:51:19 | INFO | claim_audio_pipeline | OCR extraction start: real_invoice_test.png
+2026-02-22 17:51:23 | INFO | claim_audio_pipeline | OCR extraction complete: lines=20 avg_confidence=0.654
+2026-02-22 17:51:23 | DEBUG | claim_audio_pipeline | Cleaning OCR text
+2026-02-22 17:51:23 | INFO | claim_audio_pipeline | Extracting structured invoice fields
+2026-02-22 17:51:23 | INFO | claim_audio_pipeline | Document validation complete is_valid=True missing=[] overall_confidence=0.713
+2026-02-22 17:51:23 | INFO | claim_audio_pipeline | Document result JSON written: output/doc_eae5cd2b0f11486fa8247c884c60f99f.json
+2026-02-22 17:51:23 | INFO | claim_audio_pipeline | Document pipeline complete request_id=eae5cd2b0f11486fa8247c884c60f99f
+2026-02-22 17:55:51 | INFO | claim_audio_pipeline | Loading EasyOCR model: language=en use_cuda=False
+2026-02-22 17:55:53 | INFO | claim_audio_pipeline | EasyOCR model loaded
+2026-02-22 17:55:53 | INFO | claim_audio_pipeline | Document pipeline start: ./updated_invoice_test.png
+2026-02-22 17:55:53 | INFO | claim_audio_pipeline | Document intake: file=updated_invoice_test.png filetype=.png
+2026-02-22 17:55:53 | INFO | claim_audio_pipeline | File is already an image, validating...
+2026-02-22 17:55:53 | DEBUG | claim_audio_pipeline | Image validated: size=800x900 mode=RGB
+2026-02-22 17:55:53 | INFO | claim_audio_pipeline | OCR extraction start: updated_invoice_test.png
+2026-02-22 17:55:57 | INFO | claim_audio_pipeline | OCR extraction complete: lines=33 avg_confidence=0.843
+2026-02-22 17:55:57 | DEBUG | claim_audio_pipeline | Cleaning OCR text
+2026-02-22 17:55:57 | INFO | claim_audio_pipeline | Extracting structured invoice fields
+2026-02-22 17:55:57 | INFO | claim_audio_pipeline | Document validation complete is_valid=False missing=['total_amount'] overall_confidence=0.685
+2026-02-22 17:55:57 | INFO | claim_audio_pipeline | Document result JSON written: output/doc_df52574e4a3a494cb858349dde2c7808.json
+2026-02-22 17:55:57 | INFO | claim_audio_pipeline | Document pipeline complete request_id=df52574e4a3a494cb858349dde2c7808
+2026-02-22 17:56:32 | INFO | claim_audio_pipeline | Loading EasyOCR model: language=en use_cuda=False
+2026-02-22 17:56:34 | INFO | claim_audio_pipeline | EasyOCR model loaded
+2026-02-22 17:56:34 | INFO | claim_audio_pipeline | Document pipeline start: ./updated_invoice_test.png
+2026-02-22 17:56:34 | INFO | claim_audio_pipeline | Document intake: file=updated_invoice_test.png filetype=.png
+2026-02-22 17:56:34 | INFO | claim_audio_pipeline | File is already an image, validating...
+2026-02-22 17:56:34 | DEBUG | claim_audio_pipeline | Image validated: size=800x900 mode=RGB
+2026-02-22 17:56:34 | INFO | claim_audio_pipeline | OCR extraction start: updated_invoice_test.png
+2026-02-22 17:56:39 | INFO | claim_audio_pipeline | OCR extraction complete: lines=33 avg_confidence=0.843
+2026-02-22 17:56:39 | DEBUG | claim_audio_pipeline | Cleaning OCR text
+2026-02-22 17:56:39 | INFO | claim_audio_pipeline | Extracting structured invoice fields
+2026-02-22 17:56:39 | INFO | claim_audio_pipeline | Document validation complete is_valid=False missing=['total_amount'] overall_confidence=0.753
+2026-02-22 17:56:39 | INFO | claim_audio_pipeline | Document result JSON written: output/doc_b2c5d243418e45aa9eaf4576e646797d.json
+2026-02-22 17:56:39 | INFO | claim_audio_pipeline | Document pipeline complete request_id=b2c5d243418e45aa9eaf4576e646797d
+2026-02-22 17:57:10 | INFO | claim_audio_pipeline | Loading EasyOCR model: language=en use_cuda=False
+2026-02-22 17:57:12 | INFO | claim_audio_pipeline | EasyOCR model loaded
+2026-02-22 17:57:12 | INFO | claim_audio_pipeline | Document pipeline start: ./updated_invoice_test.png
+2026-02-22 17:57:12 | INFO | claim_audio_pipeline | Document intake: file=updated_invoice_test.png filetype=.png
+2026-02-22 17:57:12 | INFO | claim_audio_pipeline | File is already an image, validating...
+2026-02-22 17:57:12 | DEBUG | claim_audio_pipeline | Image validated: size=800x900 mode=RGB
+2026-02-22 17:57:12 | INFO | claim_audio_pipeline | OCR extraction start: updated_invoice_test.png
+2026-02-22 17:57:16 | INFO | claim_audio_pipeline | OCR extraction complete: lines=33 avg_confidence=0.843
+2026-02-22 17:57:16 | DEBUG | claim_audio_pipeline | Cleaning OCR text
+2026-02-22 17:57:16 | INFO | claim_audio_pipeline | Extracting structured invoice fields
+2026-02-22 17:57:16 | INFO | claim_audio_pipeline | Document validation complete is_valid=False missing=['total_amount'] overall_confidence=0.753
+2026-02-22 17:57:16 | INFO | claim_audio_pipeline | Document result JSON written: output/doc_4663d9bea1284ec08cf0aeb0384fe1f5.json
+2026-02-22 17:57:16 | INFO | claim_audio_pipeline | Document pipeline complete request_id=4663d9bea1284ec08cf0aeb0384fe1f5
+2026-02-22 18:01:51 | INFO | claim_audio_pipeline | Loading EasyOCR model: language=en use_cuda=False
+2026-02-22 18:01:54 | INFO | claim_audio_pipeline | EasyOCR model loaded
+2026-02-22 18:01:54 | INFO | claim_audio_pipeline | Document pipeline start: ./updated_invoice_test.png
+2026-02-22 18:01:54 | INFO | claim_audio_pipeline | Document intake: file=updated_invoice_test.png filetype=.png
+2026-02-22 18:01:54 | INFO | claim_audio_pipeline | File is already an image, validating...
+2026-02-22 18:01:54 | DEBUG | claim_audio_pipeline | Image validated: size=800x900 mode=RGB
+2026-02-22 18:01:54 | INFO | claim_audio_pipeline | OCR extraction start: updated_invoice_test.png
+2026-02-22 18:01:59 | INFO | claim_audio_pipeline | OCR extraction complete: lines=33 avg_confidence=0.843
+2026-02-22 18:01:59 | DEBUG | claim_audio_pipeline | Cleaning OCR text
+2026-02-22 18:01:59 | INFO | claim_audio_pipeline | Extracting structured invoice fields
+2026-02-22 18:01:59 | INFO | claim_audio_pipeline | Document validation complete is_valid=False missing=['total_amount'] overall_confidence=0.753
+2026-02-22 18:01:59 | INFO | claim_audio_pipeline | Document result JSON written: output/doc_551ef67eb815489291f810facfee3dce.json
+2026-02-22 18:01:59 | INFO | claim_audio_pipeline | Document pipeline complete request_id=551ef67eb815489291f810facfee3dce
+2026-02-22 18:03:53 | INFO | claim_audio_pipeline | Loading EasyOCR model: language=en use_cuda=False
+2026-02-22 18:03:55 | INFO | claim_audio_pipeline | EasyOCR model loaded
+2026-02-22 18:03:55 | INFO | claim_audio_pipeline | Document pipeline start: ./updated_invoice_test.png
+2026-02-22 18:03:55 | INFO | claim_audio_pipeline | Document intake: file=updated_invoice_test.png filetype=.png
+2026-02-22 18:03:55 | INFO | claim_audio_pipeline | File is already an image, validating...
+2026-02-22 18:03:55 | DEBUG | claim_audio_pipeline | Image validated: size=800x900 mode=RGB
+2026-02-22 18:03:55 | INFO | claim_audio_pipeline | OCR extraction start: updated_invoice_test.png
+2026-02-22 18:03:59 | INFO | claim_audio_pipeline | OCR extraction complete: lines=33 avg_confidence=0.843
+2026-02-22 18:03:59 | DEBUG | claim_audio_pipeline | Cleaning OCR text
+2026-02-22 18:03:59 | INFO | claim_audio_pipeline | Extracting structured invoice fields
+2026-02-22 18:03:59 | INFO | claim_audio_pipeline | Document validation complete is_valid=True missing=[] overall_confidence=0.789
+2026-02-22 18:03:59 | INFO | claim_audio_pipeline | Document result JSON written: output/doc_81c6a60c170e478b8d8f2a8098ebc971.json
+2026-02-22 18:03:59 | INFO | claim_audio_pipeline | Document pipeline complete request_id=81c6a60c170e478b8d8f2a8098ebc971
+2026-02-22 18:04:08 | INFO | claim_audio_pipeline | Loading EasyOCR model: language=en use_cuda=False
+2026-02-22 18:04:10 | INFO | claim_audio_pipeline | EasyOCR model loaded
+2026-02-22 18:04:10 | INFO | claim_audio_pipeline | Document pipeline start: ./updated_invoice_test.png
+2026-02-22 18:04:10 | INFO | claim_audio_pipeline | Document intake: file=updated_invoice_test.png filetype=.png
+2026-02-22 18:04:10 | INFO | claim_audio_pipeline | File is already an image, validating...
+2026-02-22 18:04:10 | DEBUG | claim_audio_pipeline | Image validated: size=800x900 mode=RGB
+2026-02-22 18:04:10 | INFO | claim_audio_pipeline | OCR extraction start: updated_invoice_test.png
+2026-02-22 18:04:14 | INFO | claim_audio_pipeline | OCR extraction complete: lines=33 avg_confidence=0.843
+2026-02-22 18:04:14 | DEBUG | claim_audio_pipeline | Cleaning OCR text
+2026-02-22 18:04:14 | INFO | claim_audio_pipeline | Extracting structured invoice fields
+2026-02-22 18:04:14 | INFO | claim_audio_pipeline | Document validation complete is_valid=True missing=[] overall_confidence=0.789
+2026-02-22 18:04:14 | INFO | claim_audio_pipeline | Document result JSON written: output/doc_41695a400f1147519ad201ea1b87f371.json
+2026-02-22 18:04:14 | INFO | claim_audio_pipeline | Document pipeline complete request_id=41695a400f1147519ad201ea1b87f371
+2026-02-22 18:08:57 | INFO | claim_audio_pipeline | Loading EasyOCR model: language=en use_cuda=False
+2026-02-22 18:08:59 | INFO | claim_audio_pipeline | EasyOCR model loaded
+2026-02-22 18:08:59 | INFO | claim_audio_pipeline | Document pipeline start: ./updated_invoice_test.png
+2026-02-22 18:08:59 | INFO | claim_audio_pipeline | Document intake: file=updated_invoice_test.png filetype=.png
+2026-02-22 18:08:59 | INFO | claim_audio_pipeline | File is already an image, validating...
+2026-02-22 18:08:59 | DEBUG | claim_audio_pipeline | Image validated: size=800x900 mode=RGB
+2026-02-22 18:08:59 | INFO | claim_audio_pipeline | OCR extraction start: updated_invoice_test.png
+2026-02-22 18:09:03 | INFO | claim_audio_pipeline | OCR extraction complete: lines=33 avg_confidence=0.843
+2026-02-22 18:09:03 | DEBUG | claim_audio_pipeline | Cleaning OCR text
+2026-02-22 18:09:03 | INFO | claim_audio_pipeline | Extracting structured invoice fields
+2026-02-22 18:09:03 | INFO | claim_audio_pipeline | Document validation complete is_valid=True missing=[] overall_confidence=0.789
+2026-02-22 18:09:03 | INFO | claim_audio_pipeline | Document result JSON written: output/doc_03fed855fb6b47498fd8ccdf21b21a86.json
+2026-02-22 18:09:03 | INFO | claim_audio_pipeline | Document pipeline complete request_id=03fed855fb6b47498fd8ccdf21b21a86

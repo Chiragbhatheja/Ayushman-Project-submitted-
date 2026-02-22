@@ -1,0 +1,43 @@
+{
+  "request_id": "8af30e4276e14d099b953ee50cf7f8c9",
+  "created_at": "2026-02-22T11:50:22.955915",
+  "document": {
+    "source_type": ".png",
+    "source_path": "./test_invoice.png",
+    "file_type": ".png",
+    "page_count": 1
+  },
+  "ocr": {
+    "raw_ocr_text": "INVOICE\nInvoice Number INV-202400123\nInvoice Date: 25 February 2028\nABC Corporation Ltd\nTo XYZ Manufacturing Inc\nDescription\nPate\ncmount\nIndustrial Parts\n500.00\n25,000.00\nConsulting Services 20\n1,500.00\n30,000.00\nSubtotal: 55,000.00\nGST (18%4. 9,900.00\nTotal Amount 84,900.00\nGST Number: 27AAHCS1234FIZO\nFrom:",
+    "cleaned_text": "invoice invoice number inv-202400123 invoice date: 25 february 2028 abc corporation ltd to xyz manufacturing inc description pate cmount industrial parts 500.00 25,0.00 consulting services 20 1,500.00 30,0.00 subtotal: 55,0.00 gst 184. 9,900.00 total amount 84,900.00 gst number: 27aahcs1234fizo from:",
+    "ocr_confidence": 0.7979379813166347,
+    "ocr_meta": {
+      "line_count": 19,
+      "avg_confidence": 0.798,
+      "min_confidence": 0.509,
+      "max_confidence": 0.997
+    }
+  },
+  "invoice": {
+    "invoice_number": "inv-202400123",
+    "invoice_date": "2028-02-25",
+    "total_amount": 55.0,
+    "gst_number": "27AAHCS1234FIZO",
+    "buyer_name": null,
+    "seller_name": "invoice"
+  },
+  "validation": {
+    "is_valid": true,
+    "missing_fields": [],
+    "confidence": {
+      "invoice_number": 0.85,
+      "invoice_date": 0.9,
+      "total_amount": 0.9,
+      "gst_number": 0.85,
+      "buyer_name": 0.0,
+      "seller_name": 0.75,
+      "ocr": 0.798
+    },
+    "overall_confidence": 0.744
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "request_id": "81c6a60c170e478b8d8f2a8098ebc971",
+  "created_at": "2026-02-22T12:33:59.230966",
+  "document": {
+    "source_type": ".png",
+    "source_path": "./updated_invoice_test.png",
+    "file_type": ".png",
+    "page_count": 1
+  },
+  "ocr": {
+    "raw_ocr_text": "TAX INVOICE\nInvoice No: JWLJ2024/0455\nDate: 20-02-2025\nFROM:\nPatel Gold\nDiamond Works\nZaveri Bazar, Ahmedabad\n380001, Gujarat\nGSTIN: 24AABCP8901W1Z4\nPAN: AABCP89O1W\nTo:\nSpark\nlobby\nCG Road, Ahmedabad\n380006\nGSTIN: 24AABCS2345X1Z7\nPO: POISJC/2024/012\nDelivery Challan: DCIPGDI2024/0456\n22K Gold Necklace Set\n7113/10 pCs\n1,50,000\nRs. 15,00,000\nCGST\n5%. Rs. 22,500\nSGST\n5%: Rs. 22,500\nTotal: Rs_\n15,45,000\nOverdue: 55 days\nNote:\nregistration applied for, certificate pending\ngold\nUdyam",
+    "cleaned_text": "tax invoice invoice no: jwlj20240455 date: 20-02-2025 from: patel gold diamond works zaveri bazar, ahmedabad 380001, gujarat gstin: 24aabcp8901w1z4 pan: aabcp89o1w to: spark lobby cg road, ahmedabad 380006 gstin: 24aabcs2345x1z7 po: poisjc2024012 delivery challan: dcipgdi20240456 22k gold necklace set 711310 pcs 1,50,000 rs. 15,00,000 cgst 5. rs. 22,500 sgst 5: rs. 22,500 total: rs_ 15,45,000 overdue: 55 days note: registration applied for, certificate pending gold udyam",
+    "ocr_confidence": 0.8433842440011944,
+    "ocr_meta": {
+      "line_count": 33,
+      "avg_confidence": 0.843,
+      "min_confidence": 0.361,
+      "max_confidence": 1.0
+    }
+  },
+  "invoice": {
+    "invoice_number": "jwlj20240455",
+    "invoice_date": "2025-02-20",
+    "total_amount": 1545000.0,
+    "gst_number": "24AABCP8901W1Z4",
+    "buyer_name": "spark lobby cg road, ahmedabad 380006",
+    "seller_name": "patel gold diamond works",
+    "pan_number": "AABCP89O1W",
+    "po_number": "poisjc2024012",
+    "delivery_challan": "dcipgdi20240456",
+    "line_items_count": 1,
+    "cgst_amount": 22500.0,
+    "sgst_amount": 22500.0,
+    "igst_amount": null,
+    "overdue_days": 55,
+    "udyam_registration": true
+  },
+  "validation": {
+    "is_valid": true,
+    "missing_fields": [],
+    "confidence": {
+      "invoice_number": 0.85,
+      "invoice_date": 0.9,
+      "total_amount": 0.9,
+      "gst_number": 0.85,
+      "buyer_name": 0.75,
+      "seller_name": 0.75,
+      "pan_number": 0.85,
+      "po_number": 0.8,
+      "delivery_challan": 0.75,
+      "line_items_count": 0.6,
+      "cgst_amount": 0.85,
+      "sgst_amount": 0.85,
+      "igst_amount": 0.0,
+      "overdue_days": 0.8,
+      "udyam_registration": 0.8,
+      "ocr": 0.843
+    },
+    "overall_confidence": 0.789
+  }
+}

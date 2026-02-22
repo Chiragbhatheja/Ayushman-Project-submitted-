@@ -1,0 +1,76 @@
+{
+  "request_id": "ffb2be7347db40e6b258e06912f9f87a",
+  "created_at": "2026-02-21T11:57:35.270241",
+  "audio": {
+    "source_type": "microphone",
+    "source_path": null,
+    "normalized_wav_path": ".work/normalized_0e5f0c652f504cfc8d89b5d39a46af7d.wav",
+    "duration_seconds": 10.0,
+    "sample_rate": 16000,
+    "channels": 1
+  },
+  "transcription": {
+    "raw_transcript": "Hello, the amount is 15,000 rupees, date is 20 December 2025 and accident was caused.",
+    "cleaned_transcript": "hello, the amount is 15,000 rupees, date is 20 december 2025 and accident was caused.",
+    "stt_confidence": 0.921,
+    "whisper_meta": {
+      "text": " Hello, the amount is 15,000 rupees, date is 20 December 2025 and accident was caused.",
+      "segments": [
+        {
+          "id": 0,
+          "seek": 0,
+          "start": 0.0,
+          "end": 10.0,
+          "text": " Hello, the amount is 15,000 rupees, date is 20 December 2025 and accident was caused.",
+          "tokens": [
+            50364,
+            2425,
+            11,
+            264,
+            2372,
+            307,
+            2119,
+            11,
+            1360,
+            24638,
+            11,
+            4002,
+            307,
+            945,
+            7687,
+            39209,
+            293,
+            6398,
+            390,
+            7008,
+            13,
+            50864
+          ],
+          "temperature": 0.0,
+          "avg_logprob": -0.3704457075699516,
+          "compression_ratio": 1.0119047619047619,
+          "no_speech_prob": 0.0794052854180336
+        }
+      ],
+      "language": "en"
+    }
+  },
+  "claim": {
+    "incident_date": "2025-12-20",
+    "claimed_amount": 15000.0,
+    "claim_type": "accident",
+    "full_description": "Hello, the amount is 15,000 rupees, date is 20 december 2025 and accident was caused."
+  },
+  "validation": {
+    "is_valid": true,
+    "missing_fields": [],
+    "confidence": {
+      "incident_date": 0.9,
+      "claimed_amount": 0.9,
+      "claim_type": 0.85,
+      "full_description": 1.0,
+      "stt": 0.921
+    },
+    "overall_confidence": 0.917
+  }
+}

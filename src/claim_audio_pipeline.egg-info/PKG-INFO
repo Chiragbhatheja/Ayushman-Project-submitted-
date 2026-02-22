@@ -1,0 +1,75 @@
+Metadata-Version: 2.4
+Name: claim-audio-pipeline
+Version: 0.1.0
+Summary: Local backend pipeline for insurance claim audio to structured JSON
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: openai-whisper>=20250625
+Requires-Dist: pydantic>=2.8.0
+Requires-Dist: python-dateutil>=2.9.0
+Requires-Dist: librosa>=0.10.2
+Requires-Dist: soundfile>=0.12.1
+Requires-Dist: sounddevice>=0.4.7
+Requires-Dist: numpy>=1.26.0
+Requires-Dist: noisereduce>=3.0.0
+Requires-Dist: paddleocr>=2.7.0
+Requires-Dist: pymupdf>=1.24.0
+Requires-Dist: pillow>=11.0.0
+
+# Insurance Claim Audio Pipeline (Local, No UI)
+
+Backend-only Python module that converts spoken insurance claim audio into structured, validated JSON.
+
+## Features
+- Accepts uploaded audio (`.wav`, `.mp3`) and live microphone recording.
+- Converts all inputs to `16kHz mono WAV`.
+- Transcribes locally with OpenAI Whisper (no API).
+- Cleans transcript text.
+- Extracts structured claim fields.
+- Validates required fields and emits confidence indicators.
+- Logs every stage for debugging.
+
+## Project Structure
+- `src/claim_audio_pipeline/pipeline.py` orchestrates end-to-end processing.
+- `src/claim_audio_pipeline/services/` contains reusable service modules.
+- `src/claim_audio_pipeline/models.py` defines output schemas.
+- `src/claim_audio_pipeline/cli.py` provides a simple backend runner.
+
+## Install
+```bash
+pip install -e .
+```
+
+## Usage
+### Process an uploaded file
+```bash
+claim-pipeline file --input /path/to/claim.mp3 --output-dir ./output --log-dir ./logs
+```
+
+### Record from microphone and process
+```bash
+claim-pipeline mic --duration 20 --output-dir ./output --log-dir ./logs
+```
+
+### Select Whisper model (default `base`)
+```bash
+claim-pipeline file --input /path/to/claim.wav --whisper-model small
+```
+
+## Output JSON
+Each run writes a JSON file in the selected output directory, including:
+- audio metadata
+- raw/cleaned transcript
+- extracted fields:
+  - incident date
+  - claimed amount
+  - claim type
+  - full description
+- validation metadata:
+  - missing fields
+  - confidence indicators
+  - overall confidence
+
+## Notes
+- MP3 decoding may require FFmpeg in your environment (used by backend audio decoders).
+- This module is production-minded in that Whisper model loading is cached and reused per process.

@@ -1,0 +1,11 @@
+openai-whisper>=20250625
+pydantic>=2.8.0
+python-dateutil>=2.9.0
+librosa>=0.10.2
+soundfile>=0.12.1
+sounddevice>=0.4.7
+numpy>=1.26.0
+noisereduce>=3.0.0
+paddleocr>=2.7.0
+pymupdf>=1.24.0
+pillow>=11.0.0

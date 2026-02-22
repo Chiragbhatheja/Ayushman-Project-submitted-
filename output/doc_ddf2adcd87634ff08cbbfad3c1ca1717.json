@@ -1,0 +1,63 @@
+{
+  "request_id": "ddf2adcd87634ff08cbbfad3c1ca1717",
+  "created_at": "2026-02-22T12:14:38.290264",
+  "document": {
+    "source_type": ".png",
+    "source_path": "./real_invoice_test.png",
+    "file_type": ".png",
+    "page_count": 1
+  },
+  "ocr": {
+    "raw_ocr_text": "TAX INVOICE\nInvoice Na JWL'20240456\nDate: 20-02-2024\nFROM:\nPatelGold\nDiamond Works\nZaveri Bazar; Ahmedabad - 380001,Gujarat\nGSTIN: 24AABCF89O1W1Z4\nPAN: AABCFB9OTW\nSparkle Jewellery Chain\nCG Rcad; Ahmedabad - 380008\nGSTIN: 24AABCS2345X127\nPO FOISJC/'2024012\nDelivery Challan: DC FGD/2024,0456\n22K Gold Necklace Set 7113 10 pcs Rs 1.50,000 Rs 15,00,000\nCGST I.5% Rs 22500\nSGST 1.5% Rs 22,500\nTotal: Rs 15,45,000\nOverdue: 45 days\nNote: Udyam registration applied for",
+    "cleaned_text": "tax invoice invoice na jwl20240456 date: 20-02-2024 from: patelgold diamond works zaveri bazar ahmedabad - 3801,gujarat gstin: 24aabcf89o1w1z4 pan: aabcfb9otw sparkle jewellery chain cg rcad ahmedabad - 3808 gstin: 24aabcs2345x127 po foisjc2024012 delivery challan: dc fgd2024,0456 22k gold necklace set 7113 10 pcs rs 1.50,0 rs 15,00,0 cgst i.5 rs 22500 sgst 1.5 rs 22,500 total: rs 15,45,0 overdue: 45 days note: udyam registration applied for",
+    "ocr_confidence": 0.6535058495014152,
+    "ocr_meta": {
+      "line_count": 20,
+      "avg_confidence": 0.654,
+      "min_confidence": 0.323,
+      "max_confidence": 0.97
+    }
+  },
+  "invoice": {
+    "invoice_number": "oice",
+    "invoice_date": "2024-02-20",
+    "total_amount": null,
+    "gst_number": "24AABCF89O1W1Z4",
+    "buyer_name": null,
+    "seller_name": "tax",
+    "pan_number": "AABCFB9OTW",
+    "po_number": null,
+    "delivery_challan": null,
+    "line_items_count": 1,
+    "cgst_amount": null,
+    "sgst_amount": 1.5,
+    "igst_amount": null,
+    "overdue_days": 45,
+    "udyam_registration": true
+  },
+  "validation": {
+    "is_valid": false,
+    "missing_fields": [
+      "total_amount"
+    ],
+    "confidence": {
+      "invoice_number": 0.85,
+      "invoice_date": 0.9,
+      "total_amount": 0.0,
+      "gst_number": 0.85,
+      "buyer_name": 0.0,
+      "seller_name": 0.75,
+      "pan_number": 0.85,
+      "po_number": 0.0,
+      "delivery_challan": 0.0,
+      "line_items_count": 0.6,
+      "cgst_amount": 0.0,
+      "sgst_amount": 0.85,
+      "igst_amount": 0.0,
+      "overdue_days": 0.8,
+      "udyam_registration": 0.8,
+      "ocr": 0.654
+    },
+    "overall_confidence": 0.551
+  }
+}
